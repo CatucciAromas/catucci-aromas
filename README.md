@@ -113,18 +113,53 @@
 
   <section class="section" id="produtos">
     <h2>Nossos sabonetes</h2>
+    <p>Todos os sabonetes são artesanais, feitos à mão, em pequenos lotes, com ingredientes selecionados e muito cuidado.</p>
+
     <div class="products">
       <div class="product">
-        <h3>Lavanda</h3>
-        <p>Relaxante e suave, ideal para o fim do dia.</p>
+        <h3>🍉 Melancia</h3>
+        <p>Hidratação e frescor para a pele. Rico em antioxidantes como vitamina C e licopeno, ajuda na elasticidade e no combate ao envelhecimento precoce.</p>
+        <p><strong>Indicado para todos os tipos de pele</strong></p>
+        <p><strong>150g • R$ 17,90</strong></p>
+        <a class="btn" href="https://wa.me/5518997841955" target="_blank">Comprar pelo WhatsApp</a>
       </div>
+
       <div class="product">
-        <h3>Erva-doce</h3>
-        <p>Refrescante e calmante para a pele.</p>
+        <h3>🥭 Maracujá</h3>
+        <p>Ação calmante, hidratante e nutritiva. Fragrância relaxante, rica em vitaminas e antioxidantes, com leve esfoliação natural.</p>
+        <p><strong>Indicado para todos os tipos de pele</strong></p>
+        <p><strong>100g • R$ 16,90</strong></p>
+        <a class="btn" href="https://wa.me/5518997841955" target="_blank">Comprar pelo WhatsApp</a>
       </div>
+
       <div class="product">
-        <h3>Argila branca</h3>
-        <p>Perfeito para limpeza delicada e hidratação.</p>
+        <h3>🍓 Morango</h3>
+        <p>Hidrata, nutre e auxilia na renovação da pele. Rico em vitamina C, ajuda a manter a pele saudável, macia e iluminada.</p>
+        <p><strong>100g • R$ 16,90</strong></p>
+        <a class="btn" href="https://wa.me/5518997841955" target="_blank">Comprar pelo WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <h3>🍇 Uva</h3>
+        <p>Com essência de vinho cabernet e extrato de uva, proporciona relaxamento, sofisticação e ação antioxidante.</p>
+        <p><strong>100g • R$ 16,90</strong></p>
+        <a class="btn" href="https://wa.me/5518997841955" target="_blank">Comprar pelo WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <h3>🌿 Alecrim com Sal Grosso</h3>
+        <p>Esfoliação profunda, limpeza e revitalização. Estimula a circulação e deixa a pele mais firme e renovada.</p>
+        <p><strong>Uso recomendado: até 2x por semana</strong></p>
+        <p><strong>100g • R$ 18,90</strong></p>
+        <a class="btn" href="https://wa.me/5518997841955" target="_blank">Comprar pelo WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <h3>🍇 Cachos de Uva</h3>
+        <p>Essência de vinho cabernet com extrato de uva. Rico em antioxidantes, hidrata e protege a pele, trazendo uma experiência sofisticada.</p>
+        <p><strong>Indicado para todos os tipos de pele</strong></p>
+        <p><strong>R$ 32,90</strong></p>
+        <a class="btn" href="https://wa.me/5518997841955" target="_blank">Comprar pelo WhatsApp</a>
       </div>
     </div>
   </section>
